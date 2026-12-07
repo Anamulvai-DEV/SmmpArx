@@ -1,1 +1,2 @@
-aiogram==3.13.1\naiosqlite==0.20.0\n
+aiogram==3.13.1
+aiosqlite==0.20.0
